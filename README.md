@@ -11,5 +11,4 @@ in text-based PDFs by asking questions in everyday language.
 
 ## Project status
 
-Planning completed. Implementation is in progress toward a working
-local MVP by December 31, 2026.
+Planning completed. Implementation is in progress.
